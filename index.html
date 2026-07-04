@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title data-i18n="seo_title">سيف الشامسي للمحاماة والاستشارات القانونية | شريكك الاستشاري الموثوق في الإمارات</title>
+    <meta name="description" content="مكتب سيف الشامسي للمحاماة والاستشارات القانونية يقدم خدمات التمثيل القانوني الاحترافي والاستشارات القانونية ودعم تسوية النزاعات والحلول الموجهة للأعمال في دولة الإمارات العربية المتحدة.">
+    <meta name="keywords" content="محامي في الإمارات, استشارات قانونية الإمارات, سيف الشامسي للمحاماة, مكتب محاماة دبي, محاماة أبوظبي, قضايا تجارية الإمارات, قضايا مدنية, التحكيم, تحصيل الديون, أخطاء طبية, UAE Lawyer, Legal Consultancy UAE">
+    <meta name="author" content="Saif Al Shamsi Legal Consultancy">
+    
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="سيف الشامسي للمحاماة والاستشارات القانونية">
+    <meta property="og:description" content="شريكك الاستشاري الموثوق في الإمارات العربية المتحدة - تمثيل قانوني احترافي، خدمات استشارية، وحل النزاعات.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/hero_office.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Montserrat:wght@400;500;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Theme & Language initialization to prevent FOUC/FOLC -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+            const savedLang = localStorage.getItem('lang') || 'ar';
+            document.documentElement.setAttribute('lang', savedLang);
+            document.documentElement.setAttribute('dir', savedLang === 'ar' ? 'rtl' : 'ltr');
+        })();
+    </script>
+</head>
+<body>
+
+    <!-- Sticky Header -->
+    <header class="main-header" id="navbar">
+        <div class="header-container">
+            <!-- Logo Area -->
+            <a href="#home" class="logo-area" aria-label="الصفحة الرئيسية">
+                <img src="assets/logo.jpg" alt="شعار سيف الشامسي للمحاماة" class="logo-img">
+                <div class="logo-text">
+                    <span class="firm-title" data-i18n="firm_title">سيف الشامسي</span>
+                    <span class="firm-subtitle" data-i18n="firm_subtitle">للمحاماة والاستشارات القانونية</span>
+                </div>
+            </a>
+            
+            <!-- Theme & Language Switchers -->
+            <div class="header-controls">
+                <button class="theme-switch-btn" id="theme-toggle" aria-label="تبديل المظهر">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="lang-switch-btn" id="lang-toggle" aria-label="English">
+                    EN
+                </button>
+            </div>
+            
+            <!-- Desktop Navigation Links -->
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link" data-i18n="nav_home">الرئيسية</a>
+                <a href="#about" class="nav-link" data-i18n="nav_about">من نحن</a>
+                <a href="#vision-mission" class="nav-link" data-i18n="nav_vision_mission">الرؤية والرسالة والهدف</a>
+                <a href="#core-services" class="nav-link" data-i18n="nav_services">الخدمات القانونية</a>
+                <a href="#practice-areas" class="nav-link" data-i18n="nav_practice_areas">المجالات القانونية</a>
+                <a href="#business-services" class="nav-link" data-i18n="nav_business_services">خدمات الأعمال</a>
+                <a href="#why-choose-us" class="nav-link" data-i18n="nav_why_choose_us">لماذا يختارنا العملاء</a>
+                <a href="#important-links" class="nav-link" data-i18n="nav_important_links">مواقع مهمة</a>
+                <a href="#testimonials" class="nav-link" data-i18n="nav_testimonials">آراء العملاء</a>
+                <a href="#contact" class="nav-link" data-i18n="nav_contact">التواصل</a>
+            </nav>
+
+            <!-- CTA Button & Mobile Trigger -->
+            <div class="header-actions">
+                <a href="#contact" class="header-cta" data-i18n="cta_book_consultation">احجز استشارة قانونية</a>
+                <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="فتح القائمة">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <div class="drawer-header">
+            <img src="assets/logo.jpg" alt="شعار سيف الشامسي للمحاماة" class="logo-img-mobile">
+            <button class="drawer-close" id="drawer-close" aria-label="إغلاق القائمة">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <nav class="drawer-nav">
+            <a href="#home" class="drawer-link" data-i18n="nav_home">الرئيسية</a>
+            <a href="#about" class="drawer-link" data-i18n="nav_about">من نحن</a>
+            <a href="#vision-mission" class="drawer-link" data-i18n="nav_vision_mission">الرؤية والرسالة والهدف</a>
+            <a href="#core-services" class="drawer-link" data-i18n="nav_services">الخدمات القانونية</a>
+            <a href="#practice-areas" class="drawer-link" data-i18n="nav_practice_areas">المجالات القانونية</a>
+            <a href="#business-services" class="drawer-link" data-i18n="nav_business_services">خدمات الأعمال</a>
+            <a href="#why-choose-us" class="drawer-link" data-i18n="nav_why_choose_us">لماذا يختارنا العملاء</a>
+            <a href="#important-links" class="drawer-link" data-i18n="nav_important_links">مواقع مهمة</a>
+            <a href="#testimonials" class="drawer-link" data-i18n="nav_testimonials">آراء العملاء</a>
+            <a href="#contact" class="drawer-link" data-i18n="nav_contact">التواصل</a>
+            <a href="#contact" class="drawer-cta-mobile" data-i18n="cta_book_consultation">احجز استشارة قانونية</a>
+            <div class="drawer-controls">
+                <button class="theme-switch-btn" id="theme-toggle-mobile" aria-label="تبديل المظهر">
+                    <i class="fa-solid fa-moon"></i> <span data-i18n="theme_dark">المظهر الداكن</span>
+                </button>
+                <button class="lang-switch-btn" id="lang-toggle-mobile" aria-label="English">
+                    EN
+                </button>
+            </div>
+        </nav>
+    </div>
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-glow-1"></div>
+        <div class="hero-glow-2"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge animate-fade-in">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    <span data-i18n="hero_badge">شريكك الاستشاري الموثوق في الإمارات العربية المتحدة</span>
+                </span>
+                <h1 class="hero-title animate-slide-up">
+                    <span data-i18n="firm_title">سيف الشامسي</span><br>
+                    <span data-i18n="firm_subtitle">للمحاماة والاستشارات القانونية</span>
+                </h1>
+                <p class="hero-desc animate-slide-up" data-i18n="hero_desc">
+                    شريكك الاستشاري الموثوق في الإمارات العربية المتحدة. تمثيل قانوني احترافي، خدمات استشارية، ودعم في حل النزاعات داخل دولة الإمارات العربية المتحدة.
+                </p>
+                <div class="hero-buttons animate-slide-up">
+                    <a href="#contact" class="btn btn-primary" data-i18n="btn_contact_us">تواصل معنا</a>
+                    <a href="#contact" class="btn btn-secondary" data-i18n="btn_book_consultation">احجز استشارة</a>
+                </div>
+                <!-- Statistics Row -->
+                <div class="hero-stats animate-fade-in" id="counter-section">
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="1500">0</span>
+                        <span class="stat-label" data-i18n="stat_consultations">استشارات قانونية</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="850">0</span>
+                        <span class="stat-label" data-i18n="stat_cases">قضايا ناجحة</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="1200">0</span>
+                        <span class="stat-label" data-i18n="stat_solutions">حلول قانونية</span>
+                    </div>
+                    <div class="stat-card flex-center">
+                        <span class="stat-number text-gold"><i class="fa-solid fa-user-shield"></i></span>
+                        <span class="stat-label" data-i18n="stat_support">دعم احترافي</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper animate-slide-left">
+                <div class="hero-img-box">
+                    <img src="assets/hero_office.png" alt="سيف الشامسي محامي إماراتي متميز" class="hero-lawyer-img">
+                    <div class="experience-seal">
+                        <i class="fa-solid fa-award"></i>
+                        <span data-i18n="experience_seal">ثقة وتميز</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="section about-section" id="about">
+        <div class="container grid-2">
+            <div class="about-visual animate-slide-right">
+                <div class="about-img-box">
+                    <div class="scale-of-justice">
+                        <img src="assets/golden_scale.png" alt="ميزان العدالة" class="golden-scale-img">
+                    </div>
+                    <div class="pattern-bg"></div>
+                </div>
+            </div>
+            
+            <div class="about-content animate-slide-left">
+                <span class="section-badge" data-i18n="about_badge">من نحن</span>
+                <h2 class="section-title" data-i18n="about_title">
+                    تمثيل قانوني احترافي، وخدمات استشارية، ودعم في حل النزاعات داخل الإمارات العربية المتحدة.
+                </h2>
+                <h3 class="section-subtitle" data-i18n="about_subtitle">مستشارون موثوقون | استراتيجيون، عمليّون، ويركزون على العميل.</h3>
+                
+                <div class="about-text">
+                    <p data-i18n="about_p1">
+                        مكتب سيف الشامسي للمحاماة والاستشارات القانونية هو مكتب قانوني مقره الإمارات العربية المتحدة، يقدم خدمات التمثيل القانوني الاحترافي، والاستشارات القانونية، ودعم تسوية النزاعات، والحلول القانونية الموجهة للأعمال.
+                    </p>
+                    <p data-i18n="about_p2">
+                        وقد تأسس المكتب على قاعدة قوية من النزاهة المهنية، والحكم القانوني العملي، والخدمة التي تركز على العميل.
+                    </p>
+                    <p data-i18n="about_p3">
+                        وبقيادة المحامي سيف الشامسي، يساعد المكتب الأفراد، والشركات، والمستثمرين، والمؤسسات المالية، والجهات التجارية في حماية حقوقهم، وإدارة المخاطر القانونية، وتسوية النزاعات بوضوح وكفاءة وثقة. ويُعرف المكتب بالتزامه بالممارسة القانونية المهنية، وإدارة النزاعات, والخدمات القانونية المتعلقة بالشركات.
+                    </p>
+                </div>
+                
+                <div class="about-cta">
+                    <a href="https://wa.me/971555559151" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_whatsapp">تواصل عبر الواتساب</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialized Legal Services Section (Slider) -->
+    <section class="section specialized-services-section bg-alt animate-fade-in" id="core-services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" data-i18n="specialized_badge">خدماتنا القانونية المتخصصة</span>
+                <h2 class="section-title centered" data-i18n="specialized_title">خدماتنا القانونية المتخصصة</h2>
+                <p class="section-subtitle-text centered max-800" data-i18n="specialized_desc">
+                    حلول قانونية احترافية مصممة لحماية مصالحك وتحقيق أفضل النتائج.
+                </p>
+            </div>
+            
+            <div class="specialized-slider-wrapper">
+                <div class="specialized-slider">
+                    <div class="specialized-track" id="specialized-track">
+                        <!-- Card 1 -->
+                        <div class="specialized-card">
+                            <div class="specialized-icon">
+                                <i class="fa-solid fa-folder-open"></i>
+                            </div>
+                            <h3 data-i18n="spec_study_title">دراسة القضايا</h3>
+                            <p data-i18n="spec_study_desc">تحليل شامل للقضية في حال وجود مستندات متعددة أو تعقيدات قانونية.</p>
+                        </div>
+                        
+                        <!-- Card 2 -->
+                        <div class="specialized-card">
+                            <div class="specialized-icon">
+                                <i class="fa-solid fa-gavel"></i>
+                            </div>
+                            <h3 data-i18n="spec_session_title">حضور الجلسات</h3>
+                            <p data-i18n="spec_session_desc">تمثيلك أمام المحكمة في حال عدم قدرتك على الحضور الشخصي.</p>
+                        </div>
+                        
+                        <!-- Card 3 -->
+                        <div class="specialized-card">
+                            <div class="specialized-icon">
+                                <i class="fa-solid fa-signature"></i>
+                            </div>
+                            <h3 data-i18n="spec_advocacy_title">الترافع والتوكيل</h3>
+                            <p data-i18n="spec_advocacy_desc">توكيل رسمي للمكتب للترافع الكامل أمام الجهات القضائية المختصة.</p>
+                        </div>
+                        
+                        <!-- Card 4 -->
+                        <div class="specialized-card">
+                            <div class="specialized-icon">
+                                <i class="fa-solid fa-file-pen"></i>
+                            </div>
+                            <h3 data-i18n="spec_contracts_title">صياغة العقود</h3>
+                            <p data-i18n="spec_contracts_desc">صياغة العقود القانونية والشرعية باحترافية عالية.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="specialized-controls">
+                    <button class="slider-arrow prev-btn" id="specialized-prev" aria-label="السابق">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                    <div class="specialized-dots" id="specialized-dots"></div>
+                    <button class="slider-arrow next-btn" id="specialized-next" aria-label="التالي">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Mission Goal Section -->
+    <section class="section vmg-section" id="vision-mission">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" data-i18n="vmg_badge">الرؤية والرسالة والهدف</span>
+                <h2 class="section-title centered" data-i18n="vmg_title">مسارنا نحو التميز القانوني والعدالة المستدامة</h2>
+            </div>
+            
+            <div class="vmg-grid">
+                <!-- Vision Card -->
+                <div class="vmg-card animate-slide-up">
+                    <div class="card-icon-wrap">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h3 class="vmg-title" data-i18n="vmg_vision_title">الرؤية</h3>
+                    <p class="vmg-desc">
+                        <span data-i18n="vmg_vision_desc">تتمثل رؤيتنا في تقديم خدمات قانونية شاملة تتميز بالبصيرة والمرونة والجودة التي لا تقبل التنازل.</span>
+                    </p>
+                </div>
+
+                <!-- Mission Card -->
+                <div class="vmg-card animate-slide-up" style="animation-delay: 0.1s;">
+                    <div class="card-icon-wrap">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3 class="vmg-title" data-i18n="vmg_mission_title">الرسالة</h3>
+                    <p class="vmg-desc">
+                        <span data-i18n="vmg_mission_desc">تتمثل رسالتنا في الارتقاء بممارسة القانون من خلال تقديم الخدمات القانونية بطريقة تعكس هيبة المهنة ومسؤوليتها وجديتها.</span>
+                    </p>
+                </div>
+
+                <!-- Goal Card -->
+                <div class="vmg-card animate-slide-up" style="animation-delay: 0.2s;">
+                    <div class="card-icon-wrap">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h3 class="vmg-title" data-i18n="vmg_goal_title">الهدف</h3>
+                    <p class="vmg-desc">
+                        <span data-i18n="vmg_goal_desc">هدفنا هو الحفاظ على المكانة المتميزة التي حققها المكتب والاستمرار في تقديم الخدمات القانونية بأعلى المعايير المهنية.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Important Icons Auto-Scrolling Carousel -->
+    <div class="carousel-bar-section">
+        <div class="marquee-container">
+            <div class="marquee-track">
+                <!-- Slide content repeated twice for seamless loop -->
+                <div class="marquee-item"><span class="icon">⚖</span> <span data-i18n="marquee_civil">القضايا المدنية</span></div>
+                <div class="marquee-item"><span class="icon">🏢</span> <span data-i18n="marquee_commercial">القضايا التجارية</span></div>
+                <div class="marquee-item"><span class="icon">🚔</span> <span data-i18n="marquee_criminal">القضايا الجنائية</span></div>
+                <div class="marquee-item"><span class="icon">👨‍👩‍👧</span> <span data-i18n="marquee_family">الأسرة والأحوال الشخصية</span></div>
+                <div class="marquee-item"><span class="icon">🏦</span> <span data-i18n="marquee_banking">النزاعات البنكية</span></div>
+                <div class="marquee-item"><span class="icon">🚢</span> <span data-i18n="marquee_maritime">القانون البحري</span></div>
+                <div class="marquee-item"><span class="icon">📜</span> <span data-i18n="marquee_arbitration">التحكيم</span></div>
+                <div class="marquee-item"><span class="icon">💰</span> <span data-i18n="marquee_debt">تحصيل الديون</span></div>
+                <div class="marquee-item"><span class="icon">💡</span> <span data-i18n="marquee_ip">الملكية الفكرية</span></div>
+                <div class="marquee-item"><span class="icon">🏠</span> <span data-i18n="marquee_rental">المنازعات الإيجارية</span></div>
+                <div class="marquee-item"><span class="icon">🏥</span> <span data-i18n="marquee_medical">الأخطاء الطبية</span></div>
+                
+                <!-- Repeat for seamless layout -->
+                <div class="marquee-item"><span class="icon">⚖</span> <span data-i18n="marquee_civil">القضايا المدنية</span></div>
+                <div class="marquee-item"><span class="icon">🏢</span> <span data-i18n="marquee_commercial">القضايا التجارية</span></div>
+                <div class="marquee-item"><span class="icon">🚔</span> <span data-i18n="marquee_criminal">القضايا الجنائية</span></div>
+                <div class="marquee-item"><span class="icon">👨‍👩‍👧</span> <span data-i18n="marquee_family">الأسرة والأحوال الشخصية</span></div>
+                <div class="marquee-item"><span class="icon">🏦</span> <span data-i18n="marquee_banking">النزاعات البنكية</span></div>
+                <div class="marquee-item"><span class="icon">🚢</span> <span data-i18n="marquee_maritime">القانون البحري</span></div>
+                <div class="marquee-item"><span class="icon">📜</span> <span data-i18n="marquee_arbitration">التحكيم</span></div>
+                <div class="marquee-item"><span class="icon">💰</span> <span data-i18n="marquee_debt">تحصيل الديون</span></div>
+                <div class="marquee-item"><span class="icon">💡</span> <span data-i18n="marquee_ip">الملكية الفكرية</span></div>
+                <div class="marquee-item"><span class="icon">🏠</span> <span data-i18n="marquee_rental">المنازعات الإيجارية</span></div>
+                <div class="marquee-item"><span class="icon">🏥</span> <span data-i18n="marquee_medical">الأخطاء الطبية</span></div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Practice Areas detailed Section -->
+    <section class="section practice-areas-section" id="practice-areas">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" data-i18n="practice_badge">المجالات القانونية</span>
+                <h2 class="section-title centered" data-i18n="practice_title">تغطية قانونية شاملة ومتكاملة</h2>
+                <p class="section-desc centered max-800" data-i18n="practice_desc">
+                    يقدم مكتب سيف الشامسي للمحاماة والاستشارات القانونية خدمات قانونية متكاملة تغطي مختلف التخصصات داخل دولة الإمارات العربية المتحدة، من خلال فريق قانوني متخصص يجمع بين الخبرة العملية والفهم العميق للتشريعات المحلية والاتحادية، مع التركيز على حماية حقوق العملاء وتحقيق أفضل النتائج القانونية الممكنة.
+                </p>
+            </div>
+            
+            <div class="detailed-practice-list">
+                
+                <!-- 1. Civil Cases -->
+                <div class="practice-block grid-2 align-center">
+                    <div class="practice-image animate-slide-right">
+                        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=800" alt="القضايا المدنية">
+                    </div>
+                    <div class="practice-text animate-slide-left">
+                        <div class="practice-num">01</div>
+                        <h3 data-i18n="practice_civil_title">القضايا المدنية</h3>
+                        <p data-i18n="practice_civil_desc1">
+                            نُمثل العملاء في القضايا المدنية المتعلقة بالالتزامات التعاقدية، ومطالبات التعويض، ونزاعات المسؤولية، والمطالبات العقارية، ومسائل التنفيذ، وكافة النزاعات المدنية بين الأفراد أو المؤسسات.
+                        </p>
+                        <p data-i18n="practice_civil_desc2">
+                            ويعتمد مكتبنا على تحليل دقيق لكل قضية، ودراسة الأدلة القانونية بشكل شامل، وصياغة المذكرات القانونية باحترافية عالية، مع التفاوض عند الحاجة، والتمثيل القوي أمام المحاكم المدنية لضمان حماية حقوق العملاء وتحقيق نتائج عملية قابلة للتنفيذ.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2. Commercial Cases -->
+                <div class="practice-block grid-2 align-center reverse">
+                    <div class="practice-text animate-slide-right">
+                        <div class="practice-num">02</div>
+                        <h3 data-i18n="practice_comm_title">القضايا التجارية</h3>
+                        <p data-i18n="practice_comm_desc1">
+                            نتولى إدارة القضايا التجارية المعقدة التي تنشأ بين الشركات والمستثمرين، بما في ذلك نزاعات الشركاء والمساهمين، والعقود التجارية، واتفاقيات الوكالات، والتوريد، والإخلال بالالتزامات التجارية.
+                        </p>
+                        <p data-i18n="practice_comm_desc2">
+                            ويقدم المكتب حلولاً قانونية استراتيجية تهدف إلى تقليل المخاطر التجارية, وحماية مصالح الشركات، وإعداد الدفاعات القانونية، وتمثيل العملاء أمام المحاكم والجهات المختصة خلال جميع مراحل التقاضي والتسوية.
+                        </p>
+                    </div>
+                    <div class="practice-image animate-slide-left">
+                        <img src="assets/commercial_law.png" alt="القضايا التجارية">
+                    </div>
+                </div>
+
+                <!-- 3. Criminal Cases -->
+                <div class="practice-block grid-2 align-center">
+                    <div class="practice-image animate-slide-right">
+                        <img src="assets/criminal_law.png" alt="القضايا الجنائية">
+                    </div>
+                    <div class="practice-text animate-slide-left">
+                        <div class="practice-num">03</div>
+                        <h3 data-i18n="practice_crim_title">القضايا الجنائية</h3>
+                        <p data-i18n="practice_crim_desc1">
+                            نقدم خدمات الدفاع القانوني والاستشارات في القضايا الجنائية بمختلف أنواعها، بما في ذلك التحقيقات، والجنح، والجنايات، والجرائم المالية، وقضايا الاحتيال، وخيانة الأمانة، وغيرها من القضايا الجنائية.
+                        </p>
+                        <p data-i18n="practice_crim_desc2">
+                            ويحرص المكتب على التعامل مع هذه القضايا بأقصى درجات السرية والدقة، بدءًا من مرحلة التحقيق وحتى صدور الأحكام، مع ضمان حماية حقوق الموكلين وتمثيلهم أمام الجهات القضائية بكفاءة عالية.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 4. Family Law -->
+                <div class="practice-block grid-2 align-center reverse">
+                    <div class="practice-text animate-slide-right">
+                        <div class="practice-num">04</div>
+                        <h3 data-i18n="practice_family_title">قضايا الأسرة والأحوال الشخصية</h3>
+                        <p data-i18n="practice_family_desc1">
+                            نقدم خدمات قانونية متخصصة في قضايا الأسرة، بما يشمل الطلاق، والحضانة، والنفقة، والوصاية، والميراث، والنزاعات الزوجية، وتسويات الأحوال الشخصية.
+                        </p>
+                        <p data-i18n="practice_family_desc2">
+                            ونتعامل مع هذه القضايا بحساسية عالية وسرية تامة، مع التركيز على الحلول الودية عندما يكون ذلك ممكنًا، أو التمثيل القضائي الفعّال عند الحاجة، مع مراعاة الجوانب الإنسانية والقانونية في آن واحد.
+                        </p>
+                    </div>
+                    <div class="practice-image animate-slide-left">
+                        <img src="assets/family_law.png" alt="قضايا الأسرة والأحوال الشخصية">
+                    </div>
+                </div>
+
+                <!-- 5. Banking Disputes -->
+                <div class="practice-block grid-2 align-center">
+                    <div class="practice-image animate-slide-right">
+                        <img src="assets/banking_law.png" alt="النزاعات البنكية والمالية">
+                    </div>
+                    <div class="practice-text animate-slide-left">
+                        <div class="practice-num">05</div>
+                        <h3 data-i18n="practice_bank_title">النزاعات البنكية والمالية</h3>
+                        <p data-i18n="practice_bank_desc1">
+                            نُمثل الأفراد والشركات والبنوك في النزاعات المالية المتعلقة بالقروض، والتسهيلات الائتمانية، والشيكات المرتجعة، والضمانات البنكية، والالتزامات المالية، وإجراءات التنفيذ.
+                        </p>
+                        <p data-i18n="practice_bank_desc2">
+                            ويعمل فريقنا على تقديم حلول قانونية دقيقة تشمل التفاوض، وإعادة الهيكلة، والتقاضي, والمتابعة التنفيذية، بهدف استرداد الحقوق المالية بأفضل الطرق القانونية الممكنة.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 6. Maritime Law -->
+                <div class="practice-block grid-2 align-center reverse">
+                    <div class="practice-text animate-slide-right">
+                        <div class="practice-num">06</div>
+                        <h3 data-i18n="practice_maritime_title">القانون البحري والشحن</h3>
+                        <p data-i18n="practice_maritime_desc1">
+                            نتعامل مع القضايا المتعلقة بالنقل البحري والشحن، بما في ذلك سندات الشحن، ونزاعات البضائع، والتأخير، والتلف، والمسؤوليات التعاقدية البحرية، والخدمات اللوجستية.
+                        </p>
+                        <p data-i18n="practice_maritime_desc2">
+                            ويقدم المكتب دعمًا قانونيًا متكاملًا للشركات العاملة في قطاع النقل البحري، مع تمثيل قانوني متخصص أمام الجهات القضائية والهيئات البحرية المختصة.
+                        </p>
+                    </div>
+                    <div class="practice-image animate-slide-left">
+                        <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?q=80&w=800" alt="القانون البحري والشحن">
+                    </div>
+                </div>
+
+                <!-- 7. Arbitration -->
+                <div class="practice-block grid-2 align-center">
+                    <div class="practice-image animate-slide-right">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=800" alt="التحكيم وتسوية النزاعات">
+                    </div>
+                    <div class="practice-text animate-slide-left">
+                        <div class="practice-num">07</div>
+                        <h3 data-i18n="practice_arbitration_title">التحكيم وتسوية النزاعات</h3>
+                        <p data-i18n="practice_arbitration_desc1">
+                            نقدم خدمات التحكيم في النزاعات التجارية والاستثمارية والعقارية والعابرة للحدود، بما يشمل إعداد اتفاقيات التحكيم، وصياغة المذكرات، وتمثيل العملاء أمام هيئات التحكيم.
+                        </p>
+                        <p data-i18n="practice_arbitration_desc2">
+                            كما نساعد في تنفيذ أو الطعن على أحكام التحكيم أمام المحاكم المختصة، مع التركيز على تحقيق تسويات عادلة وسريعة للنزاعات.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 8. Debt Collection -->
+                <div class="practice-block grid-2 align-center reverse">
+                    <div class="practice-text animate-slide-right">
+                        <div class="practice-num">08</div>
+                        <h3 data-i18n="practice_debt_title">تحصيل الديون والتعويضات</h3>
+                        <p data-i18n="practice_debt_desc1">
+                            نقدم خدمات احترافية لتحصيل الديون المتعثرة والمستحقة، سواء للأفراد أو الشركات أو المؤسسات المالية، من خلال استراتيجيات قانونية فعالة تشمل الإشعارات القانونية، والتفاوض، والتسوية، والتقاضي، والتنفيذ.
+                        </p>
+                        <p data-i18n="practice_debt_desc2">
+                            ويهدف نهجنا إلى استرداد الحقوق المالية بأعلى كفاءة قانونية وبأقل خسائر ممكنة للعملاء.
+                        </p>
+                    </div>
+                    <div class="practice-image animate-slide-left">
+                        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=800" alt="تحصيل الديون والتعويضات">
+                    </div>
+                </div>
+
+                <!-- 9. Intellectual Property -->
+                <div class="practice-block grid-2 align-center">
+                    <div class="practice-image animate-slide-right">
+                        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800" alt="الملكية الفكرية وبراءات الاختراع">
+                    </div>
+                    <div class="practice-text animate-slide-left">
+                        <div class="practice-num">09</div>
+                        <h3 data-i18n="practice_ip_title">الملكية الفكرية وبراءات الاختراع</h3>
+                        <p data-i18n="practice_ip_desc1">
+                            نساعد العملاء في حماية حقوق الملكية الفكرية، بما في ذلك العلامات التجارية، وبراءات الاختراع، وحقوق النشر، والأسماء التجارية، ومكافحة التعدي على الحقوق.
+                        </p>
+                        <p data-i18n="practice_ip_desc2">
+                            كما نقدم خدمات تسجيل الحقوق، وصياغة الإنذارات القانونية، والتقاضي في حالات الانتهاك، لحماية الابتكارات والأصول الفكرية للعملاء داخل وخارج الإمارات.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 10. Rental Disputes -->
+                <div class="practice-block grid-2 align-center reverse">
+                    <div class="practice-text animate-slide-right">
+                        <div class="practice-num">10</div>
+                        <h3 data-i18n="practice_rental_title">المنازعات الإيجارية في الإمارات</h3>
+                        <p data-i18n="practice_rental_desc1">
+                            نُمثل الملاك والمستأجرين والمستثمرين العقاريين في جميع أنواع النزاعات الإيجارية داخل الإمارات، بما في ذلك الإيجارات المتأخرة، والإخلاء، وتجديد العقود، وزيادات الإيجار، والصيانة، والتأمينات، وإنهاء العقود.
+                        </p>
+                        <p data-i18n="practice_rental_desc2">
+                            ونعمل على تقديم حلول قانونية عملية وسريعة تهدف إلى حماية الحقوق العقارية وتحقيق التوازن بين الأطراف المتنازعة.
+                        </p>
+                    </div>
+                    <div class="practice-image animate-slide-left">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=800" alt="المنازعات الإيجارية في الإمارات">
+                    </div>
+                </div>
+
+                <!-- 11. Medical Malpractice -->
+                <div class="practice-block grid-2 align-center">
+                    <div class="practice-image animate-slide-right">
+                        <img src="assets/medical_law.png" alt="نزاعات الأخطاء الطبية">
+                    </div>
+                    <div class="practice-text animate-slide-left">
+                        <div class="practice-num">11</div>
+                        <h3 data-i18n="practice_medical_title">نزاعات الأخطاء الطبية</h3>
+                        <p data-i18n="practice_medical_desc1">
+                            نقدم الاستشارات القانونية والتمثيل في قضايا الأخطاء الطبية ضد المستشفيات، والأطباء، وشركات التأمين، ومقدمي الخدمات الصحية.
+                        </p>
+                        <p data-i18n="practice_medical_desc2">
+                            ويشمل عملنا متابعة الشكاوى الطبية، والتقارير الفنية، والتقاضي أمام الجهات المختصة، والتفاوض على التعويضات، مع مراعاة السرية التامة والدقة في التعامل مع الجوانب الطبية والقانونية.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Business Section -->
+    <section class="section business-services-section bg-alt" id="business-services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" data-i18n="business_badge">خدمات الأعمال</span>
+                <h2 class="section-title centered" data-i18n="business_title">خدمات التمثيل والأعمال</h2>
+            </div>
+            
+            <div class="business-grid">
+                <!-- Card 1 -->
+                <div class="business-card animate-slide-up">
+                    <div class="business-icon"><i class="fa-solid fa-building-columns"></i></div>
+                    <h3 data-i18n="bus_card1_title">التمثيل أمام المحاكم ودعم التقاضي</h3>
+                    <p data-i18n="bus_card1_desc">
+                        تمثيل قانوني احترافي أمام جميع محاكم دولة الإمارات العربية المتحدة بكافة درجاتها وهيئات التحكيم.
+                    </p>
+                </div>
+                <!-- Card 2 -->
+                <div class="business-card animate-slide-up" style="animation-delay: 0.1s;">
+                    <div class="business-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3 data-i18n="bus_card2_title">خدمات الأعمال والاستثمار</h3>
+                    <p data-i18n="bus_card2_desc">
+                        تأسيس الشركات، صياغة اتفاقيات المساهمين، الدعم القانوني في الاندماج والاستحواذ وحماية الاستثمارات.
+                    </p>
+                </div>
+                <!-- Card 3 -->
+                <div class="business-card animate-slide-up" style="animation-delay: 0.2s;">
+                    <div class="business-icon"><i class="fa-solid fa-wallet"></i></div>
+                    <h3 data-i18n="bus_card3_title">خدمات تحصيل الديون</h3>
+                    <p data-i18n="bus_card3_desc">
+                        متابعة واسترداد الديون التجارية والمدنية المتعثرة بأكثر الأساليب القانونية فاعلية وسرعة.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section why-choose-us-section" id="why-choose-us">
+        <div class="container grid-2 align-center">
+            <div class="why-us-content animate-slide-right">
+                <span class="section-badge" data-i18n="why_badge">لماذا نحن</span>
+                <h2 class="section-title" data-i18n="why_title">لماذا يختارنا العملاء</h2>
+                <p class="section-desc" data-i18n="why_desc">
+                    يختار العملاء مكتب سيف الشامسي للمحاماة والاستشارات القانونية لأننا نجمع بين المعرفة القانونية الاحترافية والاستراتيجية العملية والتواصل السريع والفهم العميق للبيئة القانونية في دولة الإمارات العربية المتحدة.
+                </p>
+                
+                <div class="trust-features">
+                    <!-- Feature 1 -->
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-star"></i></div>
+                        <div class="feature-text">
+                            <h4 data-i18n="feature1_title">الاحترافية المهنية (Professionalism)</h4>
+                            <p><span data-i18n="feature1_desc">نلتزم بأعلى معايير السلوك والنزاهة المهنية في جميع خدماتنا.</span></p>
+                        </div>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-user-secret"></i></div>
+                        <div class="feature-text">
+                            <h4 data-i18n="feature2_title">السرية المطلقة (Confidentiality)</h4>
+                            <p><span data-i18n="feature2_desc">خصوصية عملائنا وقضاياهم هي أولويتنا القصوى ولدينا نظام أمني صارم لحمايتها.</span></p>
+                        </div>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-reply"></i></div>
+                        <div class="feature-text">
+                            <h4 data-i18n="feature3_title">التواصل السريع والفعال (Fast Communication)</h4>
+                            <p><span data-i18n="feature3_desc">نحرص على تحديث عملائنا بكافة تطورات قضاياهم والرد الفوري على استفساراتهم.</span></p>
+                        </div>
+                    </div>
+                    <!-- Feature 4 -->
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-chess"></i></div>
+                        <div class="feature-text">
+                            <h4 data-i18n="feature4_title">التفكير الاستراتيجي (Strategic Thinking)</h4>
+                            <p><span data-i18n="feature4_desc">نقدم حلولاً قانونية مبتكرة وعملية مصممة خصيصاً لتناسب احتياجات أعمال عملائنا.</span></p>
+                        </div>
+                    </div>
+                    <!-- Feature 5 -->
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-landmark"></i></div>
+                        <div class="feature-text">
+                            <h4 data-i18n="feature5_title">الخبرة العميقة بالقوانين الإماراتية (UAE Legal Expertise)</h4>
+                            <p><span data-i18n="feature5_desc">دراية كاملة وتامة بكافة التفاصيل التشريعية والإجرائية المحلية والاتحادية بالدولة.</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="why-us-visual animate-slide-left">
+                <div class="seal-visual-box">
+                    <img src="assets/why_us_seal.png" alt="ختم الجودة والنزاهة" class="seal-img" onerror="this.src='assets/civil_law.png'">
+                    <div class="seal-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Important Links Section -->
+    <section class="section links-section bg-alt" id="important-links">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" data-i18n="links_badge">مواقع مهمة</span>
+                <h2 class="section-title centered" data-i18n="links_title">بوابات قضائية وحكومية مفيدة</h2>
+            </div>
+            
+            <div class="links-grid">
+                <!-- Link 1 -->
+                <a href="https://www.moj.gov.ae/" target="_blank" rel="noopener noreferrer" class="link-card animate-slide-up">
+                    <div class="link-logo-box">
+                        <img src="assets/moj_logo.jpg" alt="شعار وزارة العدل">
+                    </div>
+                    <h3 data-i18n="link_moj">وزارة العدل الإماراتية</h3>
+                    <span class="visit-btn"><span data-i18n="visit_site">زيارة الموقع</span> <i class="fa-solid fa-arrow-left"></i></span>
+                </a>
+                
+                <!-- Link 2 -->
+                <a href="https://www.dc.gov.ae/PublicServices/" target="_blank" rel="noopener noreferrer" class="link-card animate-slide-up" style="animation-delay: 0.05s;">
+                    <div class="link-logo-box">
+                        <img src="assets/dubai_courts.jpg" alt="شعار محاكم دبي">
+                    </div>
+                    <h3 data-i18n="link_dubai">محاكم دبي - الخدمات العامة</h3>
+                    <span class="visit-btn"><span data-i18n="visit_site">زيارة الموقع</span> <i class="fa-solid fa-arrow-left"></i></span>
+                </a>
+                
+                <!-- Link 3 -->
+                <a href="https://www.adjd.gov.ae/ar/pages/home.aspx" target="_blank" rel="noopener noreferrer" class="link-card animate-slide-up" style="animation-delay: 0.1s;">
+                    <div class="link-logo-box">
+                        <img src="assets/abudhabi_judicial.jpg" alt="شعار دائرة القضاء أبوظبي">
+                    </div>
+                    <h3 data-i18n="link_abudhabi">دائرة القضاء - أبوظبي</h3>
+                    <span class="visit-btn"><span data-i18n="visit_site">زيارة الموقع</span> <i class="fa-solid fa-arrow-left"></i></span>
+                </a>
+                
+                <!-- Link 4 -->
+                <a href="https://sjd.ae/ar" target="_blank" rel="noopener noreferrer" class="link-card animate-slide-up" style="animation-delay: 0.15s;">
+                    <div class="link-logo-box">
+                        <img src="assets/sharjah_judicial.jpg" alt="شعار دائرة القضاء الشارقة">
+                    </div>
+                    <h3 data-i18n="link_sharjah">دائرة القضاء - الشارقة</h3>
+                    <span class="visit-btn"><span data-i18n="visit_site">زيارة الموقع</span> <i class="fa-solid fa-arrow-left"></i></span>
+                </a>
+                
+                <!-- Link 5 -->
+                <a href="https://www.moj.gov.ae/ar/services/esystems/e-filing-system.aspx" target="_blank" rel="noopener noreferrer" class="link-card animate-slide-up" style="animation-delay: 0.2s;">
+                    <div class="link-logo-box">
+                        <img src="assets/moj_logo.jpg" alt="نظام تسجيل القضايا الإلكتروني">
+                    </div>
+                    <h3 data-i18n="link_moj_eform">نظام القيد الإلكتروني - وزارة العدل</h3>
+                    <span class="visit-btn"><span data-i18n="visit_site">زيارة الموقع</span> <i class="fa-solid fa-arrow-left"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Practice Areas (Specializations) Slider Section -->
+    <section class="section specialties-section" id="specialties-slider-section">
+        <div class="container">
+            <div class="section-header text-center animate-fade-in">
+                <span class="section-badge" data-i18n="specialties_badge">مجالات التخصص</span>
+                <h2 class="section-title centered" data-i18n="specialties_title">مجالات التخصص</h2>
+            </div>
+            
+            <div class="specialties-slider-wrapper">
+                <div class="specialties-slider" id="specialties-slider-viewport">
+                    <div class="specialties-track" id="specialties-track">
+                        <!-- Clones at start (Cards 9-12) -->
+                        <div class="specialty-slide-card clone" data-index="9">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_security">🔐 القضايا الأمنية</h3>
+                        </div>
+                        <div class="specialty-slide-card clone" data-index="10">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_medical_errors">🏥 الأخطاء الطبية</h3>
+                        </div>
+                        <div class="specialty-slide-card clone" data-index="11">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-landmark"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_finance">🏦 القضايا التمويلية</h3>
+                        </div>
+                        <div class="specialty-slide-card clone" data-index="12">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-coins"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_taxes">💰 الزكاة والضرائب</h3>
+                        </div>
+
+                        <!-- Original Cards (2-12) -->
+                        <div class="specialty-slide-card" data-index="2">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-capsules"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_drugs">⚖️ قضايا المخدرات</h3>
+                        </div>
+                        <div class="specialty-slide-card" data-index="3">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_cybercrimes">💻 الجرائم الإلكترونية</h3>
+                        </div>
+                        <div class="specialty-slide-card" data-index="4">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_realestate">🏠 القضايا العقارية</h3>
+                        </div>
+                        <div class="specialty-slide-card" data-index="5">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-users-gear"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_labor">🔧 النزاعات العمالية</h3>
+                        </div>
+                        <div class="specialty-slide-card" data-index="6">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-briefcase"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_commercial">💼 القضايا التجارية</h3>
+                        </div>
+                        <div class="specialty-slide-card" data-index="7">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_rights">📄 القضايا الحقوقية</h3>
+                        </div>
+                        <div class="specialty-slide-card" data-index="8">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-people-roof"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_personal_status">👨👩👧 الأحوال الشخصية</h3>
+                        </div>
+                        <div class="specialty-slide-card" data-index="9">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_security">🔐 القضايا الأمنية</h3>
+                        </div>
+                        <div class="specialty-slide-card" data-index="10">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_medical_errors">🏥 الأخطاء الطبية</h3>
+                        </div>
+                        <div class="specialty-slide-card" data-index="11">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-landmark"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_finance">🏦 القضايا التمويلية</h3>
+                        </div>
+                        <div class="specialty-slide-card" data-index="12">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-coins"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_taxes">💰 الزكاة والضرائب</h3>
+                        </div>
+
+                        <!-- Clones at end (Cards 2-5) -->
+                        <div class="specialty-slide-card clone" data-index="2">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-capsules"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_drugs">⚖️ قضايا المخدرات</h3>
+                        </div>
+                        <div class="specialty-slide-card clone" data-index="3">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_cybercrimes">💻 الجرائم الإلكترونية</h3>
+                        </div>
+                        <div class="specialty-slide-card clone" data-index="4">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_realestate">🏠 القضايا العقارية</h3>
+                        </div>
+                        <div class="specialty-slide-card clone" data-index="5">
+                            <div class="specialty-slide-icon"><i class="fa-solid fa-users-gear"></i></div>
+                            <h3 class="specialty-slide-title" data-i18n="spec_card_labor">🔧 النزاعات العمالية</h3>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Controls -->
+                <div class="specialties-controls">
+                    <button class="specialties-arrow prev-btn" id="specialties-prev" aria-label="السابق">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                    <button class="specialties-arrow next-btn" id="specialties-next" aria-label="التالي">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials Section -->
+    <section class="section testimonials-section bg-alt" id="testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" data-i18n="testimonials_badge">آراء العملاء</span>
+                <h2 class="section-title centered" data-i18n="testimonials_title">ماذا يقول عملاؤنا عنا</h2>
+                <p class="section-subtitle-text centered max-800" data-i18n="testimonials_desc">
+                    نفخر بثقة عملائنا ويسعدنا دائماً تقديم الدعم والاستشارات القانونية بأعلى مستويات المهنية والسرعة والتميز.
+                </p>
+            </div>
+            
+            <div class="testimonials-slider-wrapper animate-slide-up">
+                <div class="testimonials-slider">
+                    <div class="testimonials-track" id="testimonials-track">
+                        <!-- Card 1 -->
+                        <div class="testimonial-card animate-slide-up">
+                            <div class="testimonial-quote-icon">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+                            <div class="testimonial-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                &ldquo;<span data-i18n="test1_text">كان عندي نزاع قانوني كبير مع شريك سابق واستشرت أكتر من مكان ولكن بدون فائدة، ولكن مكتب سيف الشامسي حل المشكلة بشكل قانوني محترم دون اللجوء للمحاكم.</span>&rdquo;
+                            </p>
+                            <div class="testimonial-author">
+                                <h4 class="author-name" data-i18n="test1_author">عبد اللطيف مفيد</h4>
+                                <span class="author-job" data-i18n="test1_job">رجل أعمال</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Card 2 -->
+                        <div class="testimonial-card animate-slide-up">
+                            <div class="testimonial-quote-icon">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+                            <div class="testimonial-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                &ldquo;<span data-i18n="test2_text">الاحتراف، الدقة، والتواصل الفعال... هذه الكلمات تلخص تجربتي مع مكتب أساس القانونية. سواء في صياغة العقود أو الاستشارات القانونية، كانوا دائماً في الموعد.</span>&rdquo;
+                            </p>
+                            <div class="testimonial-author">
+                                <h4 class="author-name" data-i18n="test2_author">عبدالحي عبد المحسن</h4>
+                                <span class="author-job" data-i18n="test2_job">صاحب شركة عقارات</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Card 3 -->
+                        <div class="testimonial-card animate-slide-up">
+                            <div class="testimonial-quote-icon">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+                            <div class="testimonial-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                &ldquo;<span data-i18n="test3_text">بصراحة مكتب في منتهي الأمانة والصدق، وحقيقي بيتعامل بطريقة بروفيشنال وناس محترمة وشاطرة.</span>&rdquo;
+                            </p>
+                            <div class="testimonial-author">
+                                <h4 class="author-name" data-i18n="test3_author">حسين أحمد</h4>
+                                <span class="author-job" data-i18n="test3_job">موظف</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Card 4 -->
+                        <div class="testimonial-card animate-slide-up">
+                            <div class="testimonial-quote-icon">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+                            <div class="testimonial-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                &ldquo;<span data-i18n="test4_text">حقيقي بشكركم بالزاف، وحصلت على الاستشارة المطلوبة وتم تبسيط وتسهيل كل شيء.</span>&rdquo;
+                            </p>
+                            <div class="testimonial-author">
+                                <h4 class="author-name" data-i18n="test4_author">فدوة عمار</h4>
+                                <span class="author-job" data-i18n="test4_job">موظفة</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Card 5 -->
+                        <div class="testimonial-card animate-slide-up">
+                            <div class="testimonial-quote-icon">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+                            <div class="testimonial-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                &ldquo;<span data-i18n="test5_text">الدقة والسرعة والأمانة، أنصح به وبشدة.</span>&rdquo;
+                            </p>
+                            <div class="testimonial-author">
+                                <h4 class="author-name" data-i18n="test5_author">محمد سمير</h4>
+                                <span class="author-job" data-i18n="test5_job">صاحب شركة</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-arrow prev-btn" id="testimonial-prev" aria-label="السابق">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                    <div class="slider-dots" id="slider-dots"></div>
+                    <button class="slider-arrow next-btn" id="testimonial-next" aria-label="التالي">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container grid-2">
+            <div class="contact-info animate-slide-right">
+                <span class="section-badge" data-i18n="contact_badge">تواصل معنا</span>
+                <h2 class="section-title" data-i18n="contact_title">نحن هنا لمساعدتك وحماية حقوقك</h2>
+                <p class="section-desc" data-i18n="contact_desc">
+                    تواصل معنا اليوم لحجز استشارتك القانونية مع المحامي سيف الشامسي وفريق عملنا المتميز.
+                </p>
+                
+                <div class="contact-details-list">
+                    <!-- Detail 1 -->
+                    <div class="contact-detail-item">
+                        <div class="icon-circle"><i class="fa-solid fa-phone"></i></div>
+                        <div class="detail-text">
+                            <span data-i18n="contact_direct_phone">الهاتف المباشر</span>
+                            <a href="tel:+971555848401" dir="ltr">+971 55 584 8401</a>
+                        </div>
+                    </div>
+                    <!-- Detail 2 -->
+                    <div class="contact-detail-item">
+                        <div class="icon-circle"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div class="detail-text">
+                            <span data-i18n="contact_main_whatsapp">الواتساب الرئيسي</span>
+                            <a href="https://wa.me/971555559151" target="_blank" rel="noopener noreferrer" dir="ltr">+971 55 555 9151</a>
+                        </div>
+                    </div>
+                    <!-- Detail 3 -->
+                    <div class="contact-detail-item">
+                        <div class="icon-circle"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="detail-text">
+                            <span data-i18n="contact_email_clients">البريد الإلكتروني للعملاء</span>
+                            <a href="mailto:info@saifalshamsilaw.ae">info@saifalshamsilaw.ae</a>
+                        </div>
+                    </div>
+                    <!-- Detail 4 -->
+                    <div class="contact-detail-item">
+                        <div class="icon-circle"><i class="fa-solid fa-envelope-open-text"></i></div>
+                        <div class="detail-text">
+                            <span data-i18n="contact_email_alt">البريد الإلكتروني البديل</span>
+                            <a href="mailto:M.newera@saifalshamsilaw.ae">M.newera@saifalshamsilaw.ae</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-block">
+                    <h4 data-i18n="contact_social_title">تابعنا عبر منصاتنا الرقمية</h4>
+                    <div class="social-row">
+                        <a href="https://www.instagram.com/saifalshamsi88ww/" target="_blank" rel="noopener noreferrer" class="social-icon-btn instagram" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/18SScJE6bp/" target="_blank" rel="noopener noreferrer" class="social-icon-btn facebook" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/971555559151" target="_blank" rel="noopener noreferrer" class="social-icon-btn whatsapp" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form-wrapper animate-slide-left">
+                <h3 data-i18n="form_title">نموذج طلب الاستشارة القانونية</h3>
+                <p data-i18n="form_desc">يرجى ملء النموذج أدناه وسيقوم مستشارونا القانونيون بالاتصال بك في أقرب وقت.</p>
+                
+                <form id="legal-consultation-form" class="consultation-form">
+                    <div class="form-group">
+                        <label for="client_name"><span data-i18n="form_name_label">الاسم الكامل</span> <span class="required">*</span></label>
+                        <input type="text" id="client_name" name="fi-sender-fullName" placeholder="أدخل اسمك بالكامل" data-i18n-placeholder="form_name_placeholder" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="client_phone"><span data-i18n="form_phone_label">رقم الهاتف</span> <span class="required">*</span></label>
+                        <input type="tel" id="client_phone" name="fi-sender-phone" placeholder="مثال: +97150000000" data-i18n-placeholder="form_phone_placeholder" required dir="ltr">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="client_email" data-i18n="form_email_label">البريد الإلكتروني</label>
+                        <input type="email" id="client_email" name="fi-sender-email" placeholder="name@example.com" data-i18n-placeholder="form_email_placeholder" dir="ltr">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="case_type"><span data-i18n="form_case_label">نوع القضية / الاستشارة</span> <span class="required">*</span></label>
+                        <select id="case_type" name="fi-sender-title" required>
+                            <option value="" disabled selected data-i18n="form_case_opt_select">اختر التخصص القانوني</option>
+                            <option value="civil" data-i18n="form_case_opt_civil">قضية مدنية</option>
+                            <option value="commercial" data-i18n="form_case_opt_commercial">قضية تجارية</option>
+                            <option value="criminal" data-i18n="form_case_opt_criminal">قضية جنائية</option>
+                            <option value="family" data-i18n="form_case_opt_family">أحوال شخصية وأسرة</option>
+                            <option value="banking" data-i18n="form_case_opt_banking">نزاعات بنكية ومالية</option>
+                            <option value="maritime" data-i18n="form_case_opt_maritime">قانون بحري وشحن</option>
+                            <option value="arbitration" data-i18n="form_case_opt_arbitration">تحكيم وتسوية منازعات</option>
+                            <option value="debt" data-i18n="form_case_opt_debt">تحصيل ديون وتعويضات</option>
+                            <option value="ip" data-i18n="form_case_opt_ip">ملكية فكرية وبراءات اختراع</option>
+                            <option value="rental" data-i18n="form_case_opt_rental">منازعات إيجارية</option>
+                            <option value="medical" data-i18n="form_case_opt_medical">نزاعات أخطاء طبية</option>
+                            <option value="business" data-i18n="form_case_opt_business">خدمات أعمال واستثمار</option>
+                            <option value="other" data-i18n="form_case_opt_other">أخرى</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="consultation_details"><span data-i18n="form_details_label">تفاصيل الاستشارة</span> <span class="required">*</span></label>
+                        <textarea id="consultation_details" name="fi-text-message" rows="5" placeholder="اكتب ملخصاً موجزاً للمشكلة أو الاستفسار القانوني" data-i18n-placeholder="form_details_placeholder" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-submit" id="submit-btn">
+                        <span data-i18n="form_submit_btn">إرسال الطلب</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <div id="form-message" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <!-- Footer col 1: Brand -->
+            <div class="footer-col brand-col">
+                <a href="#home" class="footer-logo">
+                    <img src="assets/logo.jpg" alt="شعار سيف الشامسي للمحاماة" class="logo-img-footer">
+                    <div class="logo-text">
+                        <span class="firm-title text-white" data-i18n="firm_title">سيف الشامسي</span>
+                        <span class="firm-subtitle text-gold" data-i18n="firm_subtitle">للمحاماة والاستشارات القانونية</span>
+                    </div>
+                </a>
+                <p class="footer-about-text" data-i18n="footer_about">
+                    مكتب قانوني رائد في دولة الإمارات العربية المتحدة. نقدم تمثيلاً قانونياً متكاملاً واستشارات قانونية متخصصة وفقاً لأعلى المعايير المهنية الدولية.
+                </p>
+            </div>
+            
+            <!-- Footer col 2: Quick Links -->
+            <div class="footer-col links-col">
+                <h4 data-i18n="footer_links_title">روابط سريعة</h4>
+                <ul>
+                    <li><a href="#home" data-i18n="nav_home">الرئيسية</a></li>
+                    <li><a href="#about" data-i18n="nav_about">من نحن</a></li>
+                    <li><a href="#vision-mission" data-i18n="nav_vision_mission">الرؤية والرسالة والهدف</a></li>
+                    <li><a href="#core-services" data-i18n="nav_services">الخدمات القانونية</a></li>
+                    <li><a href="#practice-areas" data-i18n="nav_practice_areas">المجالات القانونية</a></li>
+                    <li><a href="#business-services" data-i18n="nav_business_services">خدمات الأعمال</a></li>
+                    <li><a href="#why-choose-us" data-i18n="nav_why_choose_us">لماذا يختارنا العملاء</a></li>
+                </ul>
+            </div>
+            
+            <!-- Footer col 3: Contact Info -->
+            <div class="footer-col info-col">
+                <h4 data-i18n="footer_contact_title">معلومات الاتصال</h4>
+                <p><i class="fa-solid fa-location-dot"></i> <span data-i18n="footer_address">الإمارات العربية المتحدة</span></p>
+                <p><i class="fa-solid fa-phone"></i> <span data-i18n="footer_phone_direct">الهاتف المباشر</span>: <a href="tel:+971555848401" dir="ltr">+971 55 584 8401</a></p>
+                <p><i class="fa-solid fa-phone"></i> <span data-i18n="footer_phone_alt">الخط البديل</span>: <a href="tel:+971555559151" dir="ltr">+971 55 555 9151</a></p>
+                <p><i class="fa-solid fa-envelope"></i> <span data-i18n="footer_email">البريد الإلكتروني</span>: <a href="mailto:info@saifalshamsilaw.ae">info@saifalshamsilaw.ae</a></p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom text-center">
+            <div class="container footer-bottom-flex">
+                <p data-i18n="footer_copyright">&copy; 2026 مكتب سيف الشامسي للمحاماة والاستشارات القانونية. جميع الحقوق محفوظة.</p>
+                <p class="en-copyright" dir="ltr" data-i18n="footer_copyright_en">© Saif Al Shamsi Legal Consultancy</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Floating Action Bar -->
+    <div class="mobile-action-bar">
+        <a href="tel:+971555848401" class="action-btn call-action" aria-label="اتصل بنا">
+            <i class="fa-solid fa-phone"></i>
+            <span data-i18n="action_call">اتصل بنا</span>
+        </a>
+        <a href="https://wa.me/971555559151" class="action-btn whatsapp-action" target="_blank" rel="noopener noreferrer" aria-label="واتساب">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span data-i18n="action_whatsapp">واتساب</span>
+        </a>
+    </div>
+
+    <!-- Floating Action Button for Desktop/Global -->
+    <a href="https://wa.me/971555559151" class="whatsapp-floating-btn" target="_blank" rel="noopener noreferrer" aria-label="تواصل معنا عبر واتساب">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://forminit.com/sdk/v1/forminit.js"></script>
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
